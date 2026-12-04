@@ -1,620 +1,670 @@
 {
- "updated": "2026-12-04",
- "quick": [
-  {
-   "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
-   "title": {
-    "zh": "最新包 · 0.0.2.5",
-    "en": "Latest build · 0.0.2.5",
-    "vi": "Bản mới nhất · 0.0.2.5"
-   },
-   "sub": {
-    "zh": "研发 Drive 构建文件夹",
-    "en": "Developer's Drive build folder",
-    "vi": "Thư mục build trên Drive của nhà phát triển"
-   }
-  },
-  {
-   "url": "https://docs.google.com/spreadsheets/d/19nPWsZw7s_wSklfAdlalqsAB9MrO1oRj_K0IIVzoQFs/edit",
-   "title": {
-    "zh": "当前 Buglist · 0.0.2.5",
-    "en": "Current buglist · 0.0.2.5",
-    "vi": "Buglist hiện tại · 0.0.2.5"
-   },
-   "sub": {
-    "zh": "VN + SEA 合表，按 Region 区分",
-    "en": "VN + SEA in one sheet, split by Region",
-    "vi": "VN + SEA chung một bảng, phân theo Region"
-   }
-  },
-  {
-   "url": "https://drive.google.com/drive/folders/1hFlFN65ZErCvlCSJebAnd1HcU8zht1yl",
-   "title": {
-    "zh": "Buglist 文件夹",
-    "en": "Buglist folder",
-    "vi": "Thư mục Buglist"
-   },
-   "sub": {
-    "zh": "VNG 侧所有 bug 表",
-    "en": "All VNG bug sheets",
-    "vi": "Tất cả bảng bug phía VNG"
-   }
-  },
-  {
-   "url": "https://drive.google.com/drive/folders/1v6jHXt5A8kYt3IhKsdMp_0btN-hBXVrI",
-   "title": {
-    "zh": "全部构建 · bpa-vng",
-    "en": "All builds · bpa-vng",
-    "vi": "Tất cả build · bpa-vng"
-   },
-   "sub": {
-    "zh": "研发交付的所有版本文件夹",
-    "en": "Every build folder the developer delivered",
-    "vi": "Mọi thư mục phiên bản nhà phát triển đã giao"
-   }
-  }
- ],
- "builds": [
-  {
-   "ver": "0.0.3.6",
-   "date": "2026-12-04",
-   "kind": "live",
-   "current": true,
-   "tag": {
-    "zh": "测试中",
-    "en": "Testing",
-    "vi": "Đang test"
-   },
-   "items": {
-    "zh": [
-     "设置里的语言按钮在 VN、SEA 显示，语言列表依次为越南语、英语、简体中文、泰语、印尼语",
-     "修复 0.0.3.3–0.0.3.5 的 SEA iOS 正式包（Prod-AdHoc / Prod-Distribution）启动即崩溃：缺少 VNG SDK 配置文件",
-     "上述三版的 SEA iOS 正式包请勿再使用；SEA iOS QA 包和所有 VN 包不受影响",
-     "Android version code 31 / iOS build number 5"
-    ],
-    "en": [
-     "The language button in Settings is shown on VN and SEA; the list is Vietnamese, English, Simplified Chinese, Thai and Indonesian, in that order",
-     "Fixed the launch crash of the SEA iOS production IPAs (Prod-AdHoc / Prod-Distribution) in 0.0.3.3–0.0.3.5: the VNG SDK configuration file was missing",
-     "Do not use the SEA iOS production IPAs of those three builds; SEA iOS QA IPAs and all VN IPAs were not affected",
-     "Android version code 31 / iOS build number 5"
-    ],
-    "vi": [
-     "Nút ngôn ngữ trong Cài đặt hiển thị trên VN và SEA; danh sách theo thứ tự: Tiếng Việt, Tiếng Anh, Tiếng Trung giản thể, Tiếng Thái, Tiếng Indonesia",
-     "Sửa lỗi crash khi mở các IPA production SEA iOS (Prod-AdHoc / Prod-Distribution) của 0.0.3.3–0.0.3.5: thiếu file cấu hình VNG SDK",
-     "Không dùng các IPA production SEA iOS của ba bản đó; IPA QA SEA iOS và mọi IPA VN không bị ảnh hưởng",
-     "Android version code 31 / iOS build number 5"
-    ]
-   },
-   "links": [
+  "updated": "2026-12-04",
+  "quick": [
     {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1hb2thDzx3VSi_vSVjJu_es7LRKIvwf8s"
+      "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
+      "title": {
+        "zh": "最新包 · 0.0.2.5",
+        "en": "Latest build · 0.0.2.5",
+        "vi": "Bản mới nhất · 0.0.2.5"
+      },
+      "sub": {
+        "zh": "研发 Drive 构建文件夹",
+        "en": "Developer's Drive build folder",
+        "vi": "Thư mục build trên Drive của nhà phát triển"
+      }
     },
     {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/17FAoaSw81v5fzfGraM6WC-sxHley_KBV/view",
-     "sub": "CHANGELOG.md"
+      "url": "https://docs.google.com/spreadsheets/d/19nPWsZw7s_wSklfAdlalqsAB9MrO1oRj_K0IIVzoQFs/edit",
+      "title": {
+        "zh": "当前 Buglist · 0.0.2.5",
+        "en": "Current buglist · 0.0.2.5",
+        "vi": "Buglist hiện tại · 0.0.2.5"
+      },
+      "sub": {
+        "zh": "VN + SEA 合表，按 Region 区分",
+        "en": "VN + SEA in one sheet, split by Region",
+        "vi": "VN + SEA chung một bảng, phân theo Region"
+      }
     },
     {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/19gx4WvCRT-V7vp2Y4gyMAgfYhHo6RQkHD3J5kl9ZGK8/edit",
-     "sub": "VN + SEA"
+      "url": "https://drive.google.com/drive/folders/1hFlFN65ZErCvlCSJebAnd1HcU8zht1yl",
+      "title": {
+        "zh": "Buglist 文件夹",
+        "en": "Buglist folder",
+        "vi": "Thư mục Buglist"
+      },
+      "sub": {
+        "zh": "VNG 侧所有 bug 表",
+        "en": "All VNG bug sheets",
+        "vi": "Tất cả bảng bug phía VNG"
+      }
+    },
+    {
+      "url": "https://drive.google.com/drive/folders/1v6jHXt5A8kYt3IhKsdMp_0btN-hBXVrI",
+      "title": {
+        "zh": "全部构建 · bpa-vng",
+        "en": "All builds · bpa-vng",
+        "vi": "Tất cả build · bpa-vng"
+      },
+      "sub": {
+        "zh": "研发交付的所有版本文件夹",
+        "en": "Every build folder the developer delivered",
+        "vi": "Mọi thư mục phiên bản nhà phát triển đã giao"
+      }
     }
-   ]
-  },
-  {
-   "ver": "0.0.3.5",
-   "date": "2026-12-04",
-   "kind": "live",
-   "current": false,
-   "tag": {
-    "zh": "测试中",
-    "en": "Testing",
-    "vi": "Đang test"
-   },
-   "items": {
-    "zh": [
-     "设置里的 Facebook 和 Discord 按钮在 VN、SEA 的 iOS 与 Android 上默认隐藏",
-     "研发可从服务器单独开启每个按钮，无需新构建；开启后 Facebook 按钮在所有国家显示",
-     "本构建两个开关均为关闭，设置里不显示这两个按钮",
-     "Android version code 30 / iOS build number 4；其余改动同 0.0.3.4"
-    ],
-    "en": [
-     "The Facebook and Discord buttons in Settings are hidden by default on VN and SEA, on iOS and Android",
-     "The studio can show each button from the server with no new build; when shown, the Facebook button appears in every country",
-     "In this build both switches are off, so Settings shows neither button",
-     "Android version code 30 / iOS build number 4; other changes as in 0.0.3.4"
-    ],
-    "vi": [
-     "Nút Facebook và Discord trong Cài đặt bị ẩn mặc định trên VN và SEA, cả iOS lẫn Android",
-     "Studio có thể bật từng nút từ server mà không cần bản build mới; khi bật, nút Facebook hiển thị ở mọi quốc gia",
-     "Trong bản này cả hai công tắc đều tắt, Cài đặt không hiển thị hai nút này",
-     "Android version code 30 / iOS build number 4; các thay đổi khác như 0.0.3.4"
-    ]
-   },
-   "links": [
+  ],
+  "builds": [
     {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1PtZRGDGp0ybL6TJnA0ggxWZMm79J7Y4h"
+      "ver": "0.0.3.7",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": true,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "所有游戏日志都带上 Game Log v2.6 所需字段：AppsFlyer ID、VNG 用户 ID、VNG SDK 国家、设备 ID、登录渠道、系统版本",
+          "新玩家注册时发送一次 appsflyer 日志；连接期间每 85 秒发送一次 heartbeat 日志",
+          "内购、购买恢复、网页商店邮件和客服补发都记录 VNG 订单号；item_flow 里同一笔支付的道具与 recharge 行 transaction_id 相同",
+          "Register / Login / heartbeat / Recharge / item_flow 日志每小时上传到 VNG S3 Landing Zone，每日文件 GMT+7 00:10 上传（测试服运行，新字段仅本构建起才有）",
+          "Android version code 32 / iOS build number 6"
+        ],
+        "en": [
+          "Every game log carries the fields Game Log v2.6 needs: AppsFlyer ID, VNG user ID, country from the VNG SDK, device ID, sign-in channel and OS version",
+          "New players send an appsflyer log once at registration; a heartbeat log is sent every 85 seconds while connected",
+          "In-app purchases, purchase recovery, web shop mail and CS recovery record the VNG order number; in item_flow, items of one payment share the transaction_id of its recharge row",
+          "Register, Login, heartbeat, Recharge and item_flow files are uploaded to the VNG S3 Landing Zone every hour, with daily files at 00:10 GMT+7 (runs on the test server; new fields only in logs from this build on)",
+          "Android version code 32 / iOS build number 6"
+        ],
+        "vi": [
+          "Mọi game log đều có các trường Game Log v2.6 cần: AppsFlyer ID, VNG user ID, quốc gia từ VNG SDK, device ID, kênh đăng nhập và phiên bản OS",
+          "Người chơi mới gửi log appsflyer một lần khi đăng ký; log heartbeat được gửi mỗi 85 giây khi đang kết nối",
+          "Nạp trong app, khôi phục giao dịch, thư web shop và CS bù đều ghi mã đơn VNG; trong item_flow, vật phẩm của cùng một giao dịch có cùng transaction_id với dòng recharge",
+          "File Register, Login, heartbeat, Recharge và item_flow được tải lên VNG S3 Landing Zone mỗi giờ, file ngày lúc 00:10 GMT+7 (chạy trên server test; trường mới chỉ có từ bản này)",
+          "Android version code 32 / iOS build number 6"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/15KsNlrRZg_ZHiP_PfeTiZD9q6aGk5Yso"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/129rWzQg-vCeeNGoDsbpAI7I6E3WZRMyi/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1NE1NQvq7dVYKgLggOqX5nFyk2HBtOmEf6gWULfzAl5Q/edit",
+          "sub": "VN + SEA"
+        }
+      ]
     },
     {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/1RlRxRygef3k_Ot-c4TS3WdqKUlTpn4kb/view",
-     "sub": "CHANGELOG.md"
+      "ver": "0.0.3.6",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": false,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "设置里的语言按钮在 VN、SEA 显示，语言列表依次为越南语、英语、简体中文、泰语、印尼语",
+          "修复 0.0.3.3–0.0.3.5 的 SEA iOS 正式包（Prod-AdHoc / Prod-Distribution）启动即崩溃：缺少 VNG SDK 配置文件",
+          "上述三版的 SEA iOS 正式包请勿再使用；SEA iOS QA 包和所有 VN 包不受影响",
+          "Android version code 31 / iOS build number 5"
+        ],
+        "en": [
+          "The language button in Settings is shown on VN and SEA; the list is Vietnamese, English, Simplified Chinese, Thai and Indonesian, in that order",
+          "Fixed the launch crash of the SEA iOS production IPAs (Prod-AdHoc / Prod-Distribution) in 0.0.3.3–0.0.3.5: the VNG SDK configuration file was missing",
+          "Do not use the SEA iOS production IPAs of those three builds; SEA iOS QA IPAs and all VN IPAs were not affected",
+          "Android version code 31 / iOS build number 5"
+        ],
+        "vi": [
+          "Nút ngôn ngữ trong Cài đặt hiển thị trên VN và SEA; danh sách theo thứ tự: Tiếng Việt, Tiếng Anh, Tiếng Trung giản thể, Tiếng Thái, Tiếng Indonesia",
+          "Sửa lỗi crash khi mở các IPA production SEA iOS (Prod-AdHoc / Prod-Distribution) của 0.0.3.3–0.0.3.5: thiếu file cấu hình VNG SDK",
+          "Không dùng các IPA production SEA iOS của ba bản đó; IPA QA SEA iOS và mọi IPA VN không bị ảnh hưởng",
+          "Android version code 31 / iOS build number 5"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1hb2thDzx3VSi_vSVjJu_es7LRKIvwf8s"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/17FAoaSw81v5fzfGraM6WC-sxHley_KBV/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/19gx4WvCRT-V7vp2Y4gyMAgfYhHo6RQkHD3J5kl9ZGK8/edit",
+          "sub": "VN + SEA"
+        }
+      ]
     },
     {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1OA-AJVrdSgo6Ynakdp3ZFdiw5HYpGgC7BOj_8sMrZmA/edit",
-     "sub": "VN + SEA"
+      "ver": "0.0.3.5",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": false,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "设置里的 Facebook 和 Discord 按钮在 VN、SEA 的 iOS 与 Android 上默认隐藏",
+          "研发可从服务器单独开启每个按钮，无需新构建；开启后 Facebook 按钮在所有国家显示",
+          "本构建两个开关均为关闭，设置里不显示这两个按钮",
+          "Android version code 30 / iOS build number 4；其余改动同 0.0.3.4"
+        ],
+        "en": [
+          "The Facebook and Discord buttons in Settings are hidden by default on VN and SEA, on iOS and Android",
+          "The studio can show each button from the server with no new build; when shown, the Facebook button appears in every country",
+          "In this build both switches are off, so Settings shows neither button",
+          "Android version code 30 / iOS build number 4; other changes as in 0.0.3.4"
+        ],
+        "vi": [
+          "Nút Facebook và Discord trong Cài đặt bị ẩn mặc định trên VN và SEA, cả iOS lẫn Android",
+          "Studio có thể bật từng nút từ server mà không cần bản build mới; khi bật, nút Facebook hiển thị ở mọi quốc gia",
+          "Trong bản này cả hai công tắc đều tắt, Cài đặt không hiển thị hai nút này",
+          "Android version code 30 / iOS build number 4; các thay đổi khác như 0.0.3.4"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1PtZRGDGp0ybL6TJnA0ggxWZMm79J7Y4h"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1RlRxRygef3k_Ot-c4TS3WdqKUlTpn4kb/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1OA-AJVrdSgo6Ynakdp3ZFdiw5HYpGgC7BOj_8sMrZmA/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
+      "ver": "0.0.3.4",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": false,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "VN 包启动默认越南语，即使之前安装时保存过其他语言也会重置一次；之后在设置里选的语言会保留（QA No.11）",
+          "VN iOS 的 App 默认地区也设为越南语（QA No.11）",
+          "Android version code 29 / iOS build number 3；其余改动同 0.0.3.3"
+        ],
+        "en": [
+          "VN builds start in Vietnamese even if an earlier install saved another language; the language is reset once, and a language picked in Settings afterwards is kept (QA No.11)",
+          "On VN iOS, Vietnamese is also the app’s default region (QA No.11)",
+          "Android version code 29 / iOS build number 3; other changes as in 0.0.3.3"
+        ],
+        "vi": [
+          "Bản VN khởi động bằng tiếng Việt kể cả khi bản cài trước đã lưu ngôn ngữ khác; ngôn ngữ được đặt lại một lần, ngôn ngữ chọn sau đó trong Cài đặt được giữ (QA No.11)",
+          "Trên VN iOS, tiếng Việt cũng là vùng mặc định của ứng dụng (QA No.11)",
+          "Android version code 29 / iOS build number 3; các thay đổi khác như 0.0.3.3"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1XVQhdbol7K48Xou02GYUoTXM0lh_b2lw"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/17D7imcFLLQgN4fYaKn53lDd5cYwmICIY/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1eDmFgFhZTZeGYWL3AK9y-5_wl5jTp95DCVGMC5nPUc0/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
+      "ver": "0.0.3.3",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": false,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "iOS 追踪权限弹窗（ATT）改为显示游戏名 Overgeared Hero VNG（QA No.10）",
+          "iOS 提审：Privilege 礼包（大厅 PRIVILEGE 按钮、远征月卡）和 VN 的 12+ 健康提示均由服务器开关控制，本构建两个开关都关闭，过审后由研发服务器开启、无需新包；Android 始终显示（QA No.12 / No.13）",
+          "设置页 Facebook 按钮在 VN、SEA 显示，一次性 100 宝石奖励对所有国家发放（QA No.9）",
+          "含 0.0.3.2（0.0.3.1 为内部构建）：恢复 VNG 快速登录（首次启动游客登录）；iOS 内购走 VNG SDK 商店；回调晚到时最多重试 15 秒校验收据；AppsFlyer 事件按 VNG 列表；语言列表只留泰语/印尼语/越南语；越南语文本更新",
+          "含 0.0.3.2：服务器区域按构建（VN / SEA）而非设备国家；App Check 用 VNG Firebase 项目；含全球 U45 内容；文件改用新命名"
+        ],
+        "en": [
+          "The iOS App Tracking Transparency prompt names the game Overgeared Hero VNG (QA No.10)",
+          "iOS review: the Privilege pack (lobby PRIVILEGE button, Expedition monthly card) and the VN 12+ health notice are server switches; both are off in this build and the studio turns them on from the server after approval, no new build needed; Android always shows them (QA No.12 / No.13)",
+          "The Facebook button in Settings shows on VN and SEA; its one-time 100-gem reward is given in every country (QA No.9)",
+          "Includes 0.0.3.2 (0.0.3.1 was internal): back to VNG Quick Login (guest sign-in on first launch); iOS purchases via the VNG SDK store; receipt validation retries up to 15 s if the callback is late; AppsFlyer events follow the VNG list; language list Thai / Indonesian / Vietnamese only; Vietnamese text updated",
+          "Includes 0.0.3.2: server zone follows the build (VN / SEA), not device country; App Check uses VNG Firebase projects; global U45 content; new file names"
+        ],
+        "vi": [
+          "Popup ATT trên iOS hiển thị tên game Overgeared Hero VNG (QA No.10)",
+          "Duyệt iOS: gói Privilege (nút PRIVILEGE ở sảnh, thẻ tháng trong Expedition) và thông báo 12+ của VN được bật/tắt bằng server; bản này tắt cả hai, sau khi được duyệt studio bật từ server, không cần bản mới; Android luôn hiển thị (QA No.12 / No.13)",
+          "Nút Facebook trong Cài đặt hiển thị ở VN và SEA; thưởng 100 gem một lần áp dụng cho mọi quốc gia (QA No.9)",
+          "Bao gồm 0.0.3.2 (0.0.3.1 là bản nội bộ): quay lại VNG Quick Login (lần đầu đăng nhập khách); mua hàng iOS qua store của VNG SDK; thử xác thực biên lai tối đa 15 giây nếu callback đến trễ; sự kiện AppsFlyer theo danh sách VNG; danh sách ngôn ngữ chỉ còn Thái / Indonesia / Việt; cập nhật text tiếng Việt",
+          "Bao gồm 0.0.3.2: vùng server theo bản build (VN / SEA) thay vì quốc gia thiết bị; App Check dùng Firebase của VNG; có nội dung U45 toàn cầu; đổi tên tệp mới"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1C4vWBiHF2KorrmyoLAnFlKI7nxuFySdy"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/12rvWdL2Kk43un8ONeeI9jfTCueVXUtpN/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1rXAfKAP_S585ADi6IWr97rbeB8P1MMsBEgI84jKITTM/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
+      "ver": "0.0.3.0",
+      "date": "2026-11-30",
+      "kind": "live",
+      "current": false,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "iOS 审核：移除会输出 Webshop 关键词的无用代码，VNG iOS 包固定 Unity Purchasing 5.3.1；研发自测 VN 正式包的 IPA 和 archive 扫描通过",
+          "内购：VNG 计费可收到游戏商品 ID、登录的 VNG 用户 ID 和作为 roleId 的玩家 ID；后端按 Firestore 中的计费回调记录校验收据",
+          "登录：首次启动打开配置的登录渠道，之后自动沿用上次的渠道（VNG AutoLogin）",
+          "客服：设置按钮打开 VNG 客服中心，带上服务器、昵称、角色等级和公会（如有）",
+          "数据与广告：游戏事件经 VNG SDK 转发到 AppsFlyer、DataPlatform、Facebook、Firebase；VN 包重新开启激励广告和看广告购买"
+        ],
+        "en": [
+          "iOS review: removed unused code that emitted the Webshop keyword and pinned Unity Purchasing 5.3.1 for VNG iOS builds; the developer's VN production verification build passed IPA and archive scans",
+          "In-app purchases: VNG billing receives the game product ID, the signed-in VNG user ID and the player ID as roleId; the backend validates receipts against billing callback records in Firestore",
+          "Sign-in: VNG AutoLogin opens the configured sign-in channels on first launch and reuses the last channel afterwards",
+          "Customer support: the Settings button opens the VNG support center with server, nickname, character level and clan (if any)",
+          "Analytics and ads: game events are forwarded through the VNG SDK to AppsFlyer, DataPlatform, Facebook and Firebase; rewarded ads and ad-priced purchases are enabled again in VN builds"
+        ],
+        "vi": [
+          "Duyệt iOS: gỡ code không dùng có phát ra từ khóa Webshop và cố định Unity Purchasing 5.3.1 cho bản iOS VNG; bản kiểm tra Production VN của nhà phát triển đã qua quét IPA và archive",
+          "Mua trong ứng dụng: hệ thống billing VNG nhận mã sản phẩm game, VNG user ID đã đăng nhập và player ID dưới dạng roleId; backend xác thực biên lai theo bản ghi callback billing trong Firestore",
+          "Đăng nhập: VNG AutoLogin mở các kênh đăng nhập đã cấu hình ở lần mở đầu tiên và dùng lại kênh gần nhất ở các lần sau",
+          "CSKH: nút Cài đặt mở trung tâm hỗ trợ VNG kèm server, nickname, cấp nhân vật và bang hội (nếu có)",
+          "Dữ liệu và quảng cáo: sự kiện game được chuyển qua VNG SDK tới AppsFlyer, DataPlatform, Facebook, Firebase; bản VN bật lại quảng cáo có thưởng và mua bằng xem quảng cáo"
+        ]
+      },
+      "note": {
+        "zh": "文件：Android VN / SEA 的 AAB / APK、iOS VN / SEA 的 IPA（正式包附 xcarchive）、Windows 本地化 QA 工具。文件命名与包组成仍为旧格式，研发 11/30 表示会按 11/18 约定调整。",
+        "en": "Files: Android VN / SEA AAB / APK, iOS VN / SEA IPA (production builds include the xcarchive), Windows localization QA tool. File naming and package set still follow the old format; on 11/30 the developer said they will adjust to the format agreed on 11/18.",
+        "vi": "Tệp: Android VN / SEA AAB / APK, iOS VN / SEA IPA (bản Production kèm xcarchive), công cụ QA bản địa hóa cho Windows. Tên tệp và bộ gói vẫn theo định dạng cũ; ngày 30/11 nhà phát triển cho biết sẽ điều chỉnh theo định dạng đã thống nhất ngày 18/11."
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1pLLky1xwLedH1Pfew439XWI8OS21y3ta"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1HrFYN5kaiPT9m2MEeg7mJgpMPk8Kgkm9/view",
+          "sub": "0.0.3.0.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1Q2MjMcItmv61mtzWZPIxcrfU0JIuS5Wsd3agugF-H00/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
+      "ver": "0.0.2.5",
+      "date": "2026-11-17",
+      "kind": "live",
+      "current": false,
+      "tag": {
+        "zh": "正式版线 · 测试中",
+        "en": "Production line · testing",
+        "vi": "Nhánh chính thức · đang test"
+      },
+      "items": {
+        "zh": [
+          "基于全球版 1.44.0.7 重新打底",
+          "首个 iOS 包（VN / SEA 的 QA 包 + 正式包，正式包附 xcarchive）",
+          "Firebase 拆为两个项目：VNG SDK 用默认项目，游戏服务用独立的游戏项目",
+          "更换为最终版 Overgeared Hero VNG 图标；按地区写入 AppLovin 广告参数",
+          "已接入 SDK 登录；支付（IAP）、广告、AppsFlyer 事件在后续版本补齐"
+        ],
+        "en": [
+          "Rebuilt on top of global build 1.44.0.7",
+          "First iOS builds (VN / SEA, QA + Production; production builds include the xcarchive)",
+          "Firebase split into two projects: the default project for the VNG SDK, a separate game project for game services",
+          "Final Overgeared Hero VNG icon; AppLovin ad parameters set per region",
+          "SDK login integrated; payment (IAP), ads and AppsFlyer events come in later builds"
+        ],
+        "vi": [
+          "Dựng lại trên nền bản Global 1.44.0.7",
+          "Bản iOS đầu tiên (VN / SEA, QA + Production; bản Production kèm xcarchive)",
+          "Firebase tách thành hai project: project mặc định cho VNG SDK, project game riêng cho dịch vụ game",
+          "Đổi sang icon chính thức Overgeared Hero VNG; cấu hình tham số quảng cáo AppLovin theo khu vực",
+          "Đã tích hợp đăng nhập SDK; thanh toán (IAP), quảng cáo và sự kiện AppsFlyer sẽ bổ sung ở bản sau"
+        ]
+      },
+      "note": {
+        "zh": "文件：Android VN / SEA 的 QA 与 Production（APK / AAB）、iOS VN / SEA 的 QA 与 Production IPA（附 xcarchive）、Windows 本地化 QA 工具。研发 11/18 起按「App ID / 版本 / QA·Prod」命名交付。",
+        "en": "Files: Android VN / SEA QA and Production (APK / AAB), iOS VN / SEA QA and Production IPA (with xcarchive), Windows localization QA tool. From 11/18 the developer names deliveries as \"App ID / version / QA·Prod\".",
+        "vi": "Tệp: Android VN / SEA bản QA và Production (APK / AAB), iOS VN / SEA bản QA và Production IPA (kèm xcarchive), công cụ QA bản địa hóa cho Windows. Từ 18/11 nhà phát triển đặt tên bản giao theo \"App ID / phiên bản / QA·Prod\"."
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1VcG_FxgSaIASvWmrYFrT7nAnaD_-90X8/view",
+          "sub": "0.0.2.5.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/19nPWsZw7s_wSklfAdlalqsAB9MrO1oRj_K0IIVzoQFs/edit",
+          "sub": "VN + SEA"
+        }
+      ],
+      "bugs": {
+        "total": 1,
+        "vn": 0,
+        "sea": 1,
+        "open": 1
+      }
+    },
+    {
+      "ver": "0.0.2.4",
+      "date": "2026-11-17",
+      "kind": "skip",
+      "tag": {
+        "zh": "内部过渡 · 不测",
+        "en": "Internal interim · not tested",
+        "vi": "Bản trung gian nội bộ · không test"
+      },
+      "items": {
+        "zh": [
+          "同一条线的中间构建，iOS 有链接和登录问题，已被 0.0.2.5 取代"
+        ],
+        "en": [
+          "Interim build on the same line; iOS had linking and login issues; superseded by 0.0.2.5"
+        ],
+        "vi": [
+          "Bản trung gian cùng nhánh, iOS bị lỗi liên kết và đăng nhập; đã được thay bằng 0.0.2.5"
+        ]
+      },
+      "links": [
+        {
+          "type": "folder",
+          "url": "https://drive.google.com/drive/folders/1xpRAohpCHX7cYghwm9aQN6jzHk3dJ6k_"
+        }
+      ]
+    },
+    {
+      "ver": "0.0.2.3",
+      "date": "2026-11-03",
+      "kind": "green",
+      "tag": {
+        "zh": "版号提审包",
+        "en": "License submission build",
+        "vi": "Bản nộp xin giấy phép"
+      },
+      "items": {
+        "zh": [
+          "11/04 定为越南版号（G2）提审包；同批出了 VN / SEA 正式版 AAB",
+          "图标换为 C31 图标；切换账号沿用 VNG 账号管理选中的 UID，不再重新快速登录",
+          "越南语账号管理按钮文案调整"
+        ],
+        "en": [
+          "Chosen on 11/04 as the Vietnam license (G2) submission build; VN / SEA production AABs built in the same batch",
+          "Icon changed to the C31 icon; switching accounts now keeps the UID selected in VNG account management instead of re-running quick login",
+          "Vietnamese wording of the account management button adjusted"
+        ],
+        "vi": [
+          "Ngày 04/11 chốt làm bản nộp giấy phép G2 tại Việt Nam; cùng đợt có AAB chính thức VN / SEA",
+          "Đổi sang icon C31; chuyển tài khoản giữ UID đã chọn trong quản lý tài khoản VNG, không đăng nhập nhanh lại",
+          "Chỉnh câu chữ tiếng Việt của nút quản lý tài khoản"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1_z8KBO567qx8PIlEZGiVtuY4mDL4Yo8Z"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/12YFyAKuA3tXF7cJvWBgfx8-l4T3DHlDT/view",
+          "sub": "0.0.2.3.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
+          "sub": {
+            "zh": "版号包",
+            "en": "License",
+            "vi": "Giấy phép"
+          }
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1MncCLOj1gs64RrV45dLcplpbuOMtLB3UDanqsvmnjCI/edit",
+          "sub": {
+            "zh": "VN 正式版",
+            "en": "VN Prod",
+            "vi": "VN chính thức"
+          }
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1fZBoBFVwcb0azW4hZ6HZg9_5PmG9HDsye_0kxyhfyas/edit",
+          "sub": {
+            "zh": "SEA 正式版",
+            "en": "SEA Prod",
+            "vi": "SEA chính thức"
+          }
+        }
+      ],
+      "bugs": {
+        "label": {
+          "zh": "版号包 Bug",
+          "en": "License build bugs",
+          "vi": "Bug bản giấy phép"
+        },
+        "total": 5,
+        "fixed": 5,
+        "extra": {
+          "zh": "· 正式版两张表无记录",
+          "en": "· Production sheets: no entries",
+          "vi": "· Hai bảng bản chính thức: chưa có bug"
+        }
+      }
+    },
+    {
+      "ver": "0.0.2.2",
+      "date": "2026-11-02",
+      "kind": "green",
+      "tag": {
+        "zh": "版号包",
+        "en": "License build",
+        "vi": "Bản giấy phép"
+      },
+      "items": {
+        "zh": [
+          "大厅设置新增「Quản lý tài khoản VNG」账号管理按钮",
+          "VN 正式包与 Green 包改名 Overgeared Hero VNG；越南语 / 泰语 / 印尼语标题图换新 logo",
+          "同一文件夹内含 0.0.2.1：修订 155 条越南语文本"
+        ],
+        "en": [
+          "Added the \"Quản lý tài khoản VNG\" account management button to lobby settings",
+          "VN production and Green builds renamed Overgeared Hero VNG; new logo on the Vietnamese / Thai / Indonesian title screens",
+          "The same folder includes 0.0.2.1: 155 Vietnamese text fixes"
+        ],
+        "vi": [
+          "Thêm nút \"Quản lý tài khoản VNG\" trong cài đặt sảnh",
+          "Bản chính thức VN và bản Green đổi tên thành Overgeared Hero VNG; màn hình tiêu đề tiếng Việt / Thái / Indonesia dùng logo mới",
+          "Cùng thư mục có 0.0.2.1: sửa 155 chuỗi tiếng Việt"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1cUDNg_4a_DLRTb655dxc_3hYYZJsTdtm"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1wmMDlS26XtRuqFMPJXKgHkW4n3Bz9nLn/view",
+          "sub": "0.0.2.2.md"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1xcslF_sRncs_Z3nzYT-MM17ACU0uatuX/view",
+          "sub": "0.0.2.1.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
+          "sub": {
+            "zh": "版号包",
+            "en": "License",
+            "vi": "Giấy phép"
+          }
+        }
+      ],
+      "bugs": {
+        "total": 5,
+        "open": 2,
+        "nf": 3
+      }
+    },
+    {
+      "ver": "0.0.2",
+      "date": "2026-10-29",
+      "kind": "green",
+      "tag": {
+        "zh": "版号包",
+        "en": "License build",
+        "vi": "Bản giấy phép"
+      },
+      "items": {
+        "zh": [
+          "VN 包关闭广告（按钮保留但不可用）",
+          "赌博类内容遮蔽扩展到骰子活动；屏蔽词覆盖所有玩家输入框",
+          "年龄分级提示调整"
+        ],
+        "en": [
+          "Ads disabled in the VN build (button kept but inactive)",
+          "Gambling-content masking extended to the dice event; word filter now covers every player input field",
+          "Age rating notice adjusted"
+        ],
+        "vi": [
+          "Tắt quảng cáo ở bản VN (giữ nút nhưng không dùng được)",
+          "Che nội dung cờ bạc mở rộng sang sự kiện xúc xắc; lọc từ cấm áp dụng cho mọi ô nhập của người chơi",
+          "Chỉnh thông báo phân loại độ tuổi"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1oEqXy8Cicn6cqkPXX_DWEhrL8oz158zp"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1BvtaNCnZmeuwPjIQPl7vrghwckMGgtUo/view",
+          "sub": "0.0.2.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
+          "sub": {
+            "zh": "版号包",
+            "en": "License",
+            "vi": "Giấy phép"
+          }
+        }
+      ],
+      "bugs": {
+        "total": 9,
+        "fixed": 8,
+        "nf": 1
+      }
+    },
+    {
+      "ver": "0.0.1",
+      "date": "2026-10-26",
+      "kind": "green",
+      "tag": {
+        "zh": "首个版号包",
+        "en": "First license build",
+        "vi": "Bản giấy phép đầu tiên"
+      },
+      "items": {
+        "zh": [
+          "首个 VN Green 包：快速登录、越南语默认、移除轮盘、屏蔽词、12+ 标识、VNGGAMES 品牌、条款改由 VNG 托管"
+        ],
+        "en": [
+          "First VN Green build: quick login, Vietnamese by default, roulette removed, word filter, 12+ label, VNGGAMES branding, terms hosted by VNG"
+        ],
+        "vi": [
+          "Bản Green VN đầu tiên: đăng nhập nhanh, mặc định tiếng Việt, bỏ vòng quay, lọc từ cấm, nhãn 12+, thương hiệu VNGGAMES, điều khoản do VNG lưu trữ"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1y-sqAtAsvnllL1YPOUkjNFhhb5FPzere"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
+          "sub": {
+            "zh": "版号包",
+            "en": "License",
+            "vi": "Giấy phép"
+          }
+        }
+      ],
+      "bugs": {
+        "total": 13,
+        "fixed": 8,
+        "nf": 5
+      }
     }
-   ]
-  },
-  {
-   "ver": "0.0.3.4",
-   "date": "2026-12-04",
-   "kind": "live",
-   "current": false,
-   "tag": {
-    "zh": "测试中",
-    "en": "Testing",
-    "vi": "Đang test"
-   },
-   "items": {
-    "zh": [
-     "VN 包启动默认越南语，即使之前安装时保存过其他语言也会重置一次；之后在设置里选的语言会保留（QA No.11）",
-     "VN iOS 的 App 默认地区也设为越南语（QA No.11）",
-     "Android version code 29 / iOS build number 3；其余改动同 0.0.3.3"
-    ],
-    "en": [
-     "VN builds start in Vietnamese even if an earlier install saved another language; the language is reset once, and a language picked in Settings afterwards is kept (QA No.11)",
-     "On VN iOS, Vietnamese is also the app’s default region (QA No.11)",
-     "Android version code 29 / iOS build number 3; other changes as in 0.0.3.3"
-    ],
-    "vi": [
-     "Bản VN khởi động bằng tiếng Việt kể cả khi bản cài trước đã lưu ngôn ngữ khác; ngôn ngữ được đặt lại một lần, ngôn ngữ chọn sau đó trong Cài đặt được giữ (QA No.11)",
-     "Trên VN iOS, tiếng Việt cũng là vùng mặc định của ứng dụng (QA No.11)",
-     "Android version code 29 / iOS build number 3; các thay đổi khác như 0.0.3.3"
-    ]
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1XVQhdbol7K48Xou02GYUoTXM0lh_b2lw"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/17D7imcFLLQgN4fYaKn53lDd5cYwmICIY/view",
-     "sub": "CHANGELOG.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1eDmFgFhZTZeGYWL3AK9y-5_wl5jTp95DCVGMC5nPUc0/edit",
-     "sub": "VN + SEA"
-    }
-   ]
-  },
-  {
-   "ver": "0.0.3.3",
-   "date": "2026-12-04",
-   "kind": "live",
-   "current": false,
-   "tag": {
-    "zh": "测试中",
-    "en": "Testing",
-    "vi": "Đang test"
-   },
-   "items": {
-    "zh": [
-     "iOS 追踪权限弹窗（ATT）改为显示游戏名 Overgeared Hero VNG（QA No.10）",
-     "iOS 提审：Privilege 礼包（大厅 PRIVILEGE 按钮、远征月卡）和 VN 的 12+ 健康提示均由服务器开关控制，本构建两个开关都关闭，过审后由研发服务器开启、无需新包；Android 始终显示（QA No.12 / No.13）",
-     "设置页 Facebook 按钮在 VN、SEA 显示，一次性 100 宝石奖励对所有国家发放（QA No.9）",
-     "含 0.0.3.2（0.0.3.1 为内部构建）：恢复 VNG 快速登录（首次启动游客登录）；iOS 内购走 VNG SDK 商店；回调晚到时最多重试 15 秒校验收据；AppsFlyer 事件按 VNG 列表；语言列表只留泰语/印尼语/越南语；越南语文本更新",
-     "含 0.0.3.2：服务器区域按构建（VN / SEA）而非设备国家；App Check 用 VNG Firebase 项目；含全球 U45 内容；文件改用新命名"
-    ],
-    "en": [
-     "The iOS App Tracking Transparency prompt names the game Overgeared Hero VNG (QA No.10)",
-     "iOS review: the Privilege pack (lobby PRIVILEGE button, Expedition monthly card) and the VN 12+ health notice are server switches; both are off in this build and the studio turns them on from the server after approval, no new build needed; Android always shows them (QA No.12 / No.13)",
-     "The Facebook button in Settings shows on VN and SEA; its one-time 100-gem reward is given in every country (QA No.9)",
-     "Includes 0.0.3.2 (0.0.3.1 was internal): back to VNG Quick Login (guest sign-in on first launch); iOS purchases via the VNG SDK store; receipt validation retries up to 15 s if the callback is late; AppsFlyer events follow the VNG list; language list Thai / Indonesian / Vietnamese only; Vietnamese text updated",
-     "Includes 0.0.3.2: server zone follows the build (VN / SEA), not device country; App Check uses VNG Firebase projects; global U45 content; new file names"
-    ],
-    "vi": [
-     "Popup ATT trên iOS hiển thị tên game Overgeared Hero VNG (QA No.10)",
-     "Duyệt iOS: gói Privilege (nút PRIVILEGE ở sảnh, thẻ tháng trong Expedition) và thông báo 12+ của VN được bật/tắt bằng server; bản này tắt cả hai, sau khi được duyệt studio bật từ server, không cần bản mới; Android luôn hiển thị (QA No.12 / No.13)",
-     "Nút Facebook trong Cài đặt hiển thị ở VN và SEA; thưởng 100 gem một lần áp dụng cho mọi quốc gia (QA No.9)",
-     "Bao gồm 0.0.3.2 (0.0.3.1 là bản nội bộ): quay lại VNG Quick Login (lần đầu đăng nhập khách); mua hàng iOS qua store của VNG SDK; thử xác thực biên lai tối đa 15 giây nếu callback đến trễ; sự kiện AppsFlyer theo danh sách VNG; danh sách ngôn ngữ chỉ còn Thái / Indonesia / Việt; cập nhật text tiếng Việt",
-     "Bao gồm 0.0.3.2: vùng server theo bản build (VN / SEA) thay vì quốc gia thiết bị; App Check dùng Firebase của VNG; có nội dung U45 toàn cầu; đổi tên tệp mới"
-    ]
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1C4vWBiHF2KorrmyoLAnFlKI7nxuFySdy"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/12rvWdL2Kk43un8ONeeI9jfTCueVXUtpN/view",
-     "sub": "CHANGELOG.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1rXAfKAP_S585ADi6IWr97rbeB8P1MMsBEgI84jKITTM/edit",
-     "sub": "VN + SEA"
-    }
-   ]
-  },
-  {
-   "ver": "0.0.3.0",
-   "date": "2026-11-30",
-   "kind": "live",
-   "current": false,
-   "tag": {
-    "zh": "测试中",
-    "en": "Testing",
-    "vi": "Đang test"
-   },
-   "items": {
-    "zh": [
-     "iOS 审核：移除会输出 Webshop 关键词的无用代码，VNG iOS 包固定 Unity Purchasing 5.3.1；研发自测 VN 正式包的 IPA 和 archive 扫描通过",
-     "内购：VNG 计费可收到游戏商品 ID、登录的 VNG 用户 ID 和作为 roleId 的玩家 ID；后端按 Firestore 中的计费回调记录校验收据",
-     "登录：首次启动打开配置的登录渠道，之后自动沿用上次的渠道（VNG AutoLogin）",
-     "客服：设置按钮打开 VNG 客服中心，带上服务器、昵称、角色等级和公会（如有）",
-     "数据与广告：游戏事件经 VNG SDK 转发到 AppsFlyer、DataPlatform、Facebook、Firebase；VN 包重新开启激励广告和看广告购买"
-    ],
-    "en": [
-     "iOS review: removed unused code that emitted the Webshop keyword and pinned Unity Purchasing 5.3.1 for VNG iOS builds; the developer's VN production verification build passed IPA and archive scans",
-     "In-app purchases: VNG billing receives the game product ID, the signed-in VNG user ID and the player ID as roleId; the backend validates receipts against billing callback records in Firestore",
-     "Sign-in: VNG AutoLogin opens the configured sign-in channels on first launch and reuses the last channel afterwards",
-     "Customer support: the Settings button opens the VNG support center with server, nickname, character level and clan (if any)",
-     "Analytics and ads: game events are forwarded through the VNG SDK to AppsFlyer, DataPlatform, Facebook and Firebase; rewarded ads and ad-priced purchases are enabled again in VN builds"
-    ],
-    "vi": [
-     "Duyệt iOS: gỡ code không dùng có phát ra từ khóa Webshop và cố định Unity Purchasing 5.3.1 cho bản iOS VNG; bản kiểm tra Production VN của nhà phát triển đã qua quét IPA và archive",
-     "Mua trong ứng dụng: hệ thống billing VNG nhận mã sản phẩm game, VNG user ID đã đăng nhập và player ID dưới dạng roleId; backend xác thực biên lai theo bản ghi callback billing trong Firestore",
-     "Đăng nhập: VNG AutoLogin mở các kênh đăng nhập đã cấu hình ở lần mở đầu tiên và dùng lại kênh gần nhất ở các lần sau",
-     "CSKH: nút Cài đặt mở trung tâm hỗ trợ VNG kèm server, nickname, cấp nhân vật và bang hội (nếu có)",
-     "Dữ liệu và quảng cáo: sự kiện game được chuyển qua VNG SDK tới AppsFlyer, DataPlatform, Facebook, Firebase; bản VN bật lại quảng cáo có thưởng và mua bằng xem quảng cáo"
-    ]
-   },
-   "note": {
-    "zh": "文件：Android VN / SEA 的 AAB / APK、iOS VN / SEA 的 IPA（正式包附 xcarchive）、Windows 本地化 QA 工具。文件命名与包组成仍为旧格式，研发 11/30 表示会按 11/18 约定调整。",
-    "en": "Files: Android VN / SEA AAB / APK, iOS VN / SEA IPA (production builds include the xcarchive), Windows localization QA tool. File naming and package set still follow the old format; on 11/30 the developer said they will adjust to the format agreed on 11/18.",
-    "vi": "Tệp: Android VN / SEA AAB / APK, iOS VN / SEA IPA (bản Production kèm xcarchive), công cụ QA bản địa hóa cho Windows. Tên tệp và bộ gói vẫn theo định dạng cũ; ngày 30/11 nhà phát triển cho biết sẽ điều chỉnh theo định dạng đã thống nhất ngày 18/11."
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1pLLky1xwLedH1Pfew439XWI8OS21y3ta"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/1HrFYN5kaiPT9m2MEeg7mJgpMPk8Kgkm9/view",
-     "sub": "0.0.3.0.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1Q2MjMcItmv61mtzWZPIxcrfU0JIuS5Wsd3agugF-H00/edit",
-     "sub": "VN + SEA"
-    }
-   ]
-  },
-  {
-   "ver": "0.0.2.5",
-   "date": "2026-11-17",
-   "kind": "live",
-   "current": false,
-   "tag": {
-    "zh": "正式版线 · 测试中",
-    "en": "Production line · testing",
-    "vi": "Nhánh chính thức · đang test"
-   },
-   "items": {
-    "zh": [
-     "基于全球版 1.44.0.7 重新打底",
-     "首个 iOS 包（VN / SEA 的 QA 包 + 正式包，正式包附 xcarchive）",
-     "Firebase 拆为两个项目：VNG SDK 用默认项目，游戏服务用独立的游戏项目",
-     "更换为最终版 Overgeared Hero VNG 图标；按地区写入 AppLovin 广告参数",
-     "已接入 SDK 登录；支付（IAP）、广告、AppsFlyer 事件在后续版本补齐"
-    ],
-    "en": [
-     "Rebuilt on top of global build 1.44.0.7",
-     "First iOS builds (VN / SEA, QA + Production; production builds include the xcarchive)",
-     "Firebase split into two projects: the default project for the VNG SDK, a separate game project for game services",
-     "Final Overgeared Hero VNG icon; AppLovin ad parameters set per region",
-     "SDK login integrated; payment (IAP), ads and AppsFlyer events come in later builds"
-    ],
-    "vi": [
-     "Dựng lại trên nền bản Global 1.44.0.7",
-     "Bản iOS đầu tiên (VN / SEA, QA + Production; bản Production kèm xcarchive)",
-     "Firebase tách thành hai project: project mặc định cho VNG SDK, project game riêng cho dịch vụ game",
-     "Đổi sang icon chính thức Overgeared Hero VNG; cấu hình tham số quảng cáo AppLovin theo khu vực",
-     "Đã tích hợp đăng nhập SDK; thanh toán (IAP), quảng cáo và sự kiện AppsFlyer sẽ bổ sung ở bản sau"
-    ]
-   },
-   "note": {
-    "zh": "文件：Android VN / SEA 的 QA 与 Production（APK / AAB）、iOS VN / SEA 的 QA 与 Production IPA（附 xcarchive）、Windows 本地化 QA 工具。研发 11/18 起按「App ID / 版本 / QA·Prod」命名交付。",
-    "en": "Files: Android VN / SEA QA and Production (APK / AAB), iOS VN / SEA QA and Production IPA (with xcarchive), Windows localization QA tool. From 11/18 the developer names deliveries as \"App ID / version / QA·Prod\".",
-    "vi": "Tệp: Android VN / SEA bản QA và Production (APK / AAB), iOS VN / SEA bản QA và Production IPA (kèm xcarchive), công cụ QA bản địa hóa cho Windows. Từ 18/11 nhà phát triển đặt tên bản giao theo \"App ID / phiên bản / QA·Prod\"."
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/1VcG_FxgSaIASvWmrYFrT7nAnaD_-90X8/view",
-     "sub": "0.0.2.5.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/19nPWsZw7s_wSklfAdlalqsAB9MrO1oRj_K0IIVzoQFs/edit",
-     "sub": "VN + SEA"
-    }
-   ],
-   "bugs": {
-    "total": 1,
-    "vn": 0,
-    "sea": 1,
-    "open": 1
-   }
-  },
-  {
-   "ver": "0.0.2.4",
-   "date": "2026-11-17",
-   "kind": "skip",
-   "tag": {
-    "zh": "内部过渡 · 不测",
-    "en": "Internal interim · not tested",
-    "vi": "Bản trung gian nội bộ · không test"
-   },
-   "items": {
-    "zh": [
-     "同一条线的中间构建，iOS 有链接和登录问题，已被 0.0.2.5 取代"
-    ],
-    "en": [
-     "Interim build on the same line; iOS had linking and login issues; superseded by 0.0.2.5"
-    ],
-    "vi": [
-     "Bản trung gian cùng nhánh, iOS bị lỗi liên kết và đăng nhập; đã được thay bằng 0.0.2.5"
-    ]
-   },
-   "links": [
-    {
-     "type": "folder",
-     "url": "https://drive.google.com/drive/folders/1xpRAohpCHX7cYghwm9aQN6jzHk3dJ6k_"
-    }
-   ]
-  },
-  {
-   "ver": "0.0.2.3",
-   "date": "2026-11-03",
-   "kind": "green",
-   "tag": {
-    "zh": "版号提审包",
-    "en": "License submission build",
-    "vi": "Bản nộp xin giấy phép"
-   },
-   "items": {
-    "zh": [
-     "11/04 定为越南版号（G2）提审包；同批出了 VN / SEA 正式版 AAB",
-     "图标换为 C31 图标；切换账号沿用 VNG 账号管理选中的 UID，不再重新快速登录",
-     "越南语账号管理按钮文案调整"
-    ],
-    "en": [
-     "Chosen on 11/04 as the Vietnam license (G2) submission build; VN / SEA production AABs built in the same batch",
-     "Icon changed to the C31 icon; switching accounts now keeps the UID selected in VNG account management instead of re-running quick login",
-     "Vietnamese wording of the account management button adjusted"
-    ],
-    "vi": [
-     "Ngày 04/11 chốt làm bản nộp giấy phép G2 tại Việt Nam; cùng đợt có AAB chính thức VN / SEA",
-     "Đổi sang icon C31; chuyển tài khoản giữ UID đã chọn trong quản lý tài khoản VNG, không đăng nhập nhanh lại",
-     "Chỉnh câu chữ tiếng Việt của nút quản lý tài khoản"
-    ]
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1_z8KBO567qx8PIlEZGiVtuY4mDL4Yo8Z"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/12YFyAKuA3tXF7cJvWBgfx8-l4T3DHlDT/view",
-     "sub": "0.0.2.3.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
-     "sub": {
-      "zh": "版号包",
-      "en": "License",
-      "vi": "Giấy phép"
-     }
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1MncCLOj1gs64RrV45dLcplpbuOMtLB3UDanqsvmnjCI/edit",
-     "sub": {
-      "zh": "VN 正式版",
-      "en": "VN Prod",
-      "vi": "VN chính thức"
-     }
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1fZBoBFVwcb0azW4hZ6HZg9_5PmG9HDsye_0kxyhfyas/edit",
-     "sub": {
-      "zh": "SEA 正式版",
-      "en": "SEA Prod",
-      "vi": "SEA chính thức"
-     }
-    }
-   ],
-   "bugs": {
-    "label": {
-     "zh": "版号包 Bug",
-     "en": "License build bugs",
-     "vi": "Bug bản giấy phép"
-    },
-    "total": 5,
-    "fixed": 5,
-    "extra": {
-     "zh": "· 正式版两张表无记录",
-     "en": "· Production sheets: no entries",
-     "vi": "· Hai bảng bản chính thức: chưa có bug"
-    }
-   }
-  },
-  {
-   "ver": "0.0.2.2",
-   "date": "2026-11-02",
-   "kind": "green",
-   "tag": {
-    "zh": "版号包",
-    "en": "License build",
-    "vi": "Bản giấy phép"
-   },
-   "items": {
-    "zh": [
-     "大厅设置新增「Quản lý tài khoản VNG」账号管理按钮",
-     "VN 正式包与 Green 包改名 Overgeared Hero VNG；越南语 / 泰语 / 印尼语标题图换新 logo",
-     "同一文件夹内含 0.0.2.1：修订 155 条越南语文本"
-    ],
-    "en": [
-     "Added the \"Quản lý tài khoản VNG\" account management button to lobby settings",
-     "VN production and Green builds renamed Overgeared Hero VNG; new logo on the Vietnamese / Thai / Indonesian title screens",
-     "The same folder includes 0.0.2.1: 155 Vietnamese text fixes"
-    ],
-    "vi": [
-     "Thêm nút \"Quản lý tài khoản VNG\" trong cài đặt sảnh",
-     "Bản chính thức VN và bản Green đổi tên thành Overgeared Hero VNG; màn hình tiêu đề tiếng Việt / Thái / Indonesia dùng logo mới",
-     "Cùng thư mục có 0.0.2.1: sửa 155 chuỗi tiếng Việt"
-    ]
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1cUDNg_4a_DLRTb655dxc_3hYYZJsTdtm"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/1wmMDlS26XtRuqFMPJXKgHkW4n3Bz9nLn/view",
-     "sub": "0.0.2.2.md"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/1xcslF_sRncs_Z3nzYT-MM17ACU0uatuX/view",
-     "sub": "0.0.2.1.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
-     "sub": {
-      "zh": "版号包",
-      "en": "License",
-      "vi": "Giấy phép"
-     }
-    }
-   ],
-   "bugs": {
-    "total": 5,
-    "open": 2,
-    "nf": 3
-   }
-  },
-  {
-   "ver": "0.0.2",
-   "date": "2026-10-29",
-   "kind": "green",
-   "tag": {
-    "zh": "版号包",
-    "en": "License build",
-    "vi": "Bản giấy phép"
-   },
-   "items": {
-    "zh": [
-     "VN 包关闭广告（按钮保留但不可用）",
-     "赌博类内容遮蔽扩展到骰子活动；屏蔽词覆盖所有玩家输入框",
-     "年龄分级提示调整"
-    ],
-    "en": [
-     "Ads disabled in the VN build (button kept but inactive)",
-     "Gambling-content masking extended to the dice event; word filter now covers every player input field",
-     "Age rating notice adjusted"
-    ],
-    "vi": [
-     "Tắt quảng cáo ở bản VN (giữ nút nhưng không dùng được)",
-     "Che nội dung cờ bạc mở rộng sang sự kiện xúc xắc; lọc từ cấm áp dụng cho mọi ô nhập của người chơi",
-     "Chỉnh thông báo phân loại độ tuổi"
-    ]
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1oEqXy8Cicn6cqkPXX_DWEhrL8oz158zp"
-    },
-    {
-     "type": "notes",
-     "url": "https://drive.google.com/file/d/1BvtaNCnZmeuwPjIQPl7vrghwckMGgtUo/view",
-     "sub": "0.0.2.md"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
-     "sub": {
-      "zh": "版号包",
-      "en": "License",
-      "vi": "Giấy phép"
-     }
-    }
-   ],
-   "bugs": {
-    "total": 9,
-    "fixed": 8,
-    "nf": 1
-   }
-  },
-  {
-   "ver": "0.0.1",
-   "date": "2026-10-26",
-   "kind": "green",
-   "tag": {
-    "zh": "首个版号包",
-    "en": "First license build",
-    "vi": "Bản giấy phép đầu tiên"
-   },
-   "items": {
-    "zh": [
-     "首个 VN Green 包：快速登录、越南语默认、移除轮盘、屏蔽词、12+ 标识、VNGGAMES 品牌、条款改由 VNG 托管"
-    ],
-    "en": [
-     "First VN Green build: quick login, Vietnamese by default, roulette removed, word filter, 12+ label, VNGGAMES branding, terms hosted by VNG"
-    ],
-    "vi": [
-     "Bản Green VN đầu tiên: đăng nhập nhanh, mặc định tiếng Việt, bỏ vòng quay, lọc từ cấm, nhãn 12+, thương hiệu VNGGAMES, điều khoản do VNG lưu trữ"
-    ]
-   },
-   "links": [
-    {
-     "type": "download",
-     "url": "https://drive.google.com/drive/folders/1y-sqAtAsvnllL1YPOUkjNFhhb5FPzere"
-    },
-    {
-     "type": "bugs",
-     "url": "https://docs.google.com/spreadsheets/d/1NUjkarJFDBXs5RBfFD5xpV66eGFzizhUV3qky8-dGiU/edit",
-     "sub": {
-      "zh": "版号包",
-      "en": "License",
-      "vi": "Giấy phép"
-     }
-    }
-   ],
-   "bugs": {
-    "total": 13,
-    "fixed": 8,
-    "nf": 5
-   }
-  }
- ],
- "serverPackage": "https://drive.google.com/drive/folders/1zaJn5v8wIL1pfk_FPJsSh6SSc0QDNC87"
+  ],
+  "serverPackage": "https://drive.google.com/drive/folders/1zaJn5v8wIL1pfk_FPJsSh6SSc0QDNC87"
 }

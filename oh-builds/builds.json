@@ -56,10 +56,54 @@
   ],
   "builds": [
     {
-      "ver": "0.0.3.3",
+      "ver": "0.0.3.4",
       "date": "2026-12-04",
       "kind": "live",
       "current": true,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "VN 包启动默认越南语，即使之前安装时保存过其他语言也会重置一次；之后在设置里选的语言会保留（QA No.11）",
+          "VN iOS 的 App 默认地区也设为越南语（QA No.11）",
+          "Android version code 29 / iOS build number 3；其余改动同 0.0.3.3"
+        ],
+        "en": [
+          "VN builds start in Vietnamese even if an earlier install saved another language; the language is reset once, and a language picked in Settings afterwards is kept (QA No.11)",
+          "On VN iOS, Vietnamese is also the app’s default region (QA No.11)",
+          "Android version code 29 / iOS build number 3; other changes as in 0.0.3.3"
+        ],
+        "vi": [
+          "Bản VN khởi động bằng tiếng Việt kể cả khi bản cài trước đã lưu ngôn ngữ khác; ngôn ngữ được đặt lại một lần, ngôn ngữ chọn sau đó trong Cài đặt được giữ (QA No.11)",
+          "Trên VN iOS, tiếng Việt cũng là vùng mặc định của ứng dụng (QA No.11)",
+          "Android version code 29 / iOS build number 3; các thay đổi khác như 0.0.3.3"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1XVQhdbol7K48Xou02GYUoTXM0lh_b2lw"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/17D7imcFLLQgN4fYaKn53lDd5cYwmICIY/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1eDmFgFhZTZeGYWL3AK9y-5_wl5jTp95DCVGMC5nPUc0/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
+      "ver": "0.0.3.3",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": false,
       "tag": {
         "zh": "测试中",
         "en": "Testing",

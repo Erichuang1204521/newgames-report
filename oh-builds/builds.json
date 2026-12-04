@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "quick": [
     {
       "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,60 @@
   ],
   "builds": [
     {
+      "ver": "0.0.3.3",
+      "date": "2026-12-04",
+      "kind": "live",
+      "current": true,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "iOS 追踪权限弹窗（ATT）改为显示游戏名 Overgeared Hero VNG（QA No.10）",
+          "iOS 提审：Privilege 礼包（大厅 PRIVILEGE 按钮、远征月卡）和 VN 的 12+ 健康提示均由服务器开关控制，本构建两个开关都关闭，过审后由研发服务器开启、无需新包；Android 始终显示（QA No.12 / No.13）",
+          "设置页 Facebook 按钮在 VN、SEA 显示，一次性 100 宝石奖励对所有国家发放（QA No.9）",
+          "含 0.0.3.2（0.0.3.1 为内部构建）：恢复 VNG 快速登录（首次启动游客登录）；iOS 内购走 VNG SDK 商店；回调晚到时最多重试 15 秒校验收据；AppsFlyer 事件按 VNG 列表；语言列表只留泰语/印尼语/越南语；越南语文本更新",
+          "含 0.0.3.2：服务器区域按构建（VN / SEA）而非设备国家；App Check 用 VNG Firebase 项目；含全球 U45 内容；文件改用新命名"
+        ],
+        "en": [
+          "The iOS App Tracking Transparency prompt names the game Overgeared Hero VNG (QA No.10)",
+          "iOS review: the Privilege pack (lobby PRIVILEGE button, Expedition monthly card) and the VN 12+ health notice are server switches; both are off in this build and the studio turns them on from the server after approval, no new build needed; Android always shows them (QA No.12 / No.13)",
+          "The Facebook button in Settings shows on VN and SEA; its one-time 100-gem reward is given in every country (QA No.9)",
+          "Includes 0.0.3.2 (0.0.3.1 was internal): back to VNG Quick Login (guest sign-in on first launch); iOS purchases via the VNG SDK store; receipt validation retries up to 15 s if the callback is late; AppsFlyer events follow the VNG list; language list Thai / Indonesian / Vietnamese only; Vietnamese text updated",
+          "Includes 0.0.3.2: server zone follows the build (VN / SEA), not device country; App Check uses VNG Firebase projects; global U45 content; new file names"
+        ],
+        "vi": [
+          "Popup ATT trên iOS hiển thị tên game Overgeared Hero VNG (QA No.10)",
+          "Duyệt iOS: gói Privilege (nút PRIVILEGE ở sảnh, thẻ tháng trong Expedition) và thông báo 12+ của VN được bật/tắt bằng server; bản này tắt cả hai, sau khi được duyệt studio bật từ server, không cần bản mới; Android luôn hiển thị (QA No.12 / No.13)",
+          "Nút Facebook trong Cài đặt hiển thị ở VN và SEA; thưởng 100 gem một lần áp dụng cho mọi quốc gia (QA No.9)",
+          "Bao gồm 0.0.3.2 (0.0.3.1 là bản nội bộ): quay lại VNG Quick Login (lần đầu đăng nhập khách); mua hàng iOS qua store của VNG SDK; thử xác thực biên lai tối đa 15 giây nếu callback đến trễ; sự kiện AppsFlyer theo danh sách VNG; danh sách ngôn ngữ chỉ còn Thái / Indonesia / Việt; cập nhật text tiếng Việt",
+          "Bao gồm 0.0.3.2: vùng server theo bản build (VN / SEA) thay vì quốc gia thiết bị; App Check dùng Firebase của VNG; có nội dung U45 toàn cầu; đổi tên tệp mới"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1C4vWBiHF2KorrmyoLAnFlKI7nxuFySdy"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/12rvWdL2Kk43un8ONeeI9jfTCueVXUtpN/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1rXAfKAP_S585ADi6IWr97rbeB8P1MMsBEgI84jKITTM/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
       "ver": "0.0.3.0",
       "date": "2026-11-30",
       "kind": "live",
-      "current": true,
+      "current": false,
       "tag": {
         "zh": "测试中",
         "en": "Testing",

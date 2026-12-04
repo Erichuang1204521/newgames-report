@@ -56,10 +56,57 @@
  ],
  "builds": [
   {
-   "ver": "0.0.3.5",
+   "ver": "0.0.3.6",
    "date": "2026-12-04",
    "kind": "live",
    "current": true,
+   "tag": {
+    "zh": "测试中",
+    "en": "Testing",
+    "vi": "Đang test"
+   },
+   "items": {
+    "zh": [
+     "设置里的语言按钮在 VN、SEA 显示，语言列表依次为越南语、英语、简体中文、泰语、印尼语",
+     "修复 0.0.3.3–0.0.3.5 的 SEA iOS 正式包（Prod-AdHoc / Prod-Distribution）启动即崩溃：缺少 VNG SDK 配置文件",
+     "上述三版的 SEA iOS 正式包请勿再使用；SEA iOS QA 包和所有 VN 包不受影响",
+     "Android version code 31 / iOS build number 5"
+    ],
+    "en": [
+     "The language button in Settings is shown on VN and SEA; the list is Vietnamese, English, Simplified Chinese, Thai and Indonesian, in that order",
+     "Fixed the launch crash of the SEA iOS production IPAs (Prod-AdHoc / Prod-Distribution) in 0.0.3.3–0.0.3.5: the VNG SDK configuration file was missing",
+     "Do not use the SEA iOS production IPAs of those three builds; SEA iOS QA IPAs and all VN IPAs were not affected",
+     "Android version code 31 / iOS build number 5"
+    ],
+    "vi": [
+     "Nút ngôn ngữ trong Cài đặt hiển thị trên VN và SEA; danh sách theo thứ tự: Tiếng Việt, Tiếng Anh, Tiếng Trung giản thể, Tiếng Thái, Tiếng Indonesia",
+     "Sửa lỗi crash khi mở các IPA production SEA iOS (Prod-AdHoc / Prod-Distribution) của 0.0.3.3–0.0.3.5: thiếu file cấu hình VNG SDK",
+     "Không dùng các IPA production SEA iOS của ba bản đó; IPA QA SEA iOS và mọi IPA VN không bị ảnh hưởng",
+     "Android version code 31 / iOS build number 5"
+    ]
+   },
+   "links": [
+    {
+     "type": "download",
+     "url": "https://drive.google.com/drive/folders/1hb2thDzx3VSi_vSVjJu_es7LRKIvwf8s"
+    },
+    {
+     "type": "notes",
+     "url": "https://drive.google.com/file/d/17FAoaSw81v5fzfGraM6WC-sxHley_KBV/view",
+     "sub": "CHANGELOG.md"
+    },
+    {
+     "type": "bugs",
+     "url": "https://docs.google.com/spreadsheets/d/19gx4WvCRT-V7vp2Y4gyMAgfYhHo6RQkHD3J5kl9ZGK8/edit",
+     "sub": "VN + SEA"
+    }
+   ]
+  },
+  {
+   "ver": "0.0.3.5",
+   "date": "2026-12-04",
+   "kind": "live",
+   "current": false,
    "tag": {
     "zh": "测试中",
     "en": "Testing",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "quick": [
     {
       "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,60 @@
   ],
   "builds": [
     {
+      "ver": "0.0.3.8",
+      "date": "2026-12-09",
+      "kind": "live",
+      "current": true,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "VNG SDK 升级到 VGSDK Unity 1.21.0 / 原生 3.21.0（VN 和 SEA），Firebase 对齐到 Unity 13.17.1 / Apple 12.19.3（QA No.15）",
+          "修复 Android 点 Apple 登录闪退（QA No.2）；VNG 构建关闭 Sentry 的 iOS 原生崩溃处理，iOS 崩溃改由 Firebase Crashlytics 上报（QA No.5）",
+          "修复 AppsFlyer 重复事件（原名 / af_ / frb_ 三份），每个事件只发给对应渠道一次（QA No.16）",
+          "骰子素材和动画全部换成数字方块（1–6），VN 构建开启骰子活动，轮盘在 VN 仍隐藏（QA No.18）",
+          "新增 VNG BI 日志字段，改进每小时日志上传；包含内部构建 0.0.3.7 的改动；Android version code 33 / iOS build number 7"
+        ],
+        "en": [
+          "VNG SDK upgraded to VGSDK Unity 1.21.0 / native 3.21.0 (VN and SEA); Firebase aligned to Unity 13.17.1 / Apple 12.19.3 (QA No.15)",
+          "Fixed the Android crash when tapping Sign in with Apple (QA No.2); Sentry native iOS crash handler disabled on VNG builds so Firebase Crashlytics reports iOS crashes (QA No.5)",
+          "Fixed duplicate AppsFlyer events (plain, af_ and frb_ copies); each event is sent once to its intended provider (QA No.16)",
+          "All dice art and animations replaced with numbered cubes (1–6); Dice event enabled on VN builds, Roulette still hidden on VN (QA No.18)",
+          "Added VNG BI log fields and improved hourly log upload; includes changes from internal build 0.0.3.7; Android version code 33 / iOS build number 7"
+        ],
+        "vi": [
+          "Nâng cấp VNG SDK lên VGSDK Unity 1.21.0 / native 3.21.0 (VN và SEA); Firebase đồng bộ lên Unity 13.17.1 / Apple 12.19.3 (QA No.15)",
+          "Sửa lỗi crash trên Android khi bấm đăng nhập Apple (QA No.2); tắt trình xử lý crash iOS native của Sentry trên bản VNG để Firebase Crashlytics nhận crash iOS (QA No.5)",
+          "Sửa sự kiện AppsFlyer bị trùng (tên gốc, af_ và frb_); mỗi sự kiện chỉ gửi một lần đến đúng kênh (QA No.16)",
+          "Toàn bộ hình và hoạt ảnh xúc xắc được thay bằng khối số (1–6); bật sự kiện Dice trên bản VN, Roulette vẫn ẩn trên VN (QA No.18)",
+          "Thêm trường BI log của VNG, cải thiện tải log mỗi giờ; gồm các thay đổi của bản nội bộ 0.0.3.7; Android version code 33 / iOS build number 7"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1QYMz-30IQLXnjHbNskpDh1X8lqKwXfVS"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1IoSpxfUmjbFuZTysp_qdL-5P3mpZCSgr/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/1v5j1kLUyEyNRjWKth9clEzgHk1IYl9Ov2EmXlInFTbU/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
       "ver": "0.0.3.7",
       "date": "2026-12-04",
       "kind": "live",
-      "current": true,
+      "current": false,
       "tag": {
         "zh": "测试中",
         "en": "Testing",

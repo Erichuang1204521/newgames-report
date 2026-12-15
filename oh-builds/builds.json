@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "quick": [
     {
       "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,60 @@
   ],
   "builds": [
     {
+      "ver": "0.0.4.0",
+      "date": "2026-12-15",
+      "kind": "live",
+      "current": true,
+      "tag": {
+        "zh": "测试中",
+        "en": "Testing",
+        "vi": "Đang test"
+      },
+      "items": {
+        "zh": [
+          "VN 和 SEA 可分别设定开服时间：开服前显示倒计时、UTC+7 开服时间和 5 个预约奖励，倒计时归零后再查一次时间表，开服即自动进入",
+          "角色迁移：大厅账号菜单选「Transfer character」，输入全球版迁移码并核对角色名和服务器，显示迁移进度后重启进入独立的 Z- 服务器上的迁入角色；原 VNG 角色留在原服",
+          "迁移中断：用同一 VNG 账号重新登录，进游戏前会继续未完成的迁移",
+          "iOS 启动调整，Google Mobile Ads 崩溃上报不再与 Firebase Crashlytics 冲突；游戏日志系统版本字段改为 os_version（对齐 VNG v2.6 格式）",
+          "测迁移前先确认迁移服务和领码页已开；确认第一次迁移后，该角色所在全球版账号不能再玩，同账号其他角色可逐个用各自的码迁到同一 VNG 账号；赛季进度（冲刺轮次、钓鱼装备与渔获等）迁入后可能重置；Android version code 37 / iOS build number 10"
+        ],
+        "en": [
+          "VN and SEA can open at different times: before opening, players see a countdown, the opening time in UTC+7 and five pre-registration rewards; the game re-checks the schedule at zero and continues automatically when the server opens",
+          "Character transfer: from the lobby account menu choose Transfer character, enter a Global code and check the character name and server; after the progress screen the game restarts into the imported character on a separate Z- server; the existing VNG character stays on its original server",
+          "Interrupted transfers: sign back in with the same VNG account to resume a pending transfer before entering the game",
+          "iOS startup updated so Google Mobile Ads crash reporting does not compete with Firebase Crashlytics; game log OS field is now os_version (VNG v2.6 format)",
+          "Before testing transfers, check the transfer service and code page are enabled; after the first confirmed transfer the owning Global account can no longer play on Global; other characters can be transferred one at a time with separate codes; seasonal progress (Sprint rounds, fishing equipment and catches) can reset; Android version code 37 / iOS build number 10"
+        ],
+        "vi": [
+          "VN và SEA có thể mở server vào thời điểm khác nhau: trước khi mở, người chơi thấy đồng hồ đếm ngược, giờ mở (UTC+7) và 5 phần quà đăng ký trước; khi về 0 game kiểm tra lại lịch và tự vào khi server mở",
+          "Chuyển nhân vật: trong menu tài khoản ở sảnh chọn Transfer character, nhập mã Global và kiểm tra tên nhân vật, server; sau màn hình tiến trình game khởi động lại vào nhân vật đã chuyển trên server Z- riêng; nhân vật VNG cũ vẫn ở server gốc",
+          "Chuyển bị gián đoạn: đăng nhập lại bằng cùng tài khoản VNG để tiếp tục trước khi vào game",
+          "Điều chỉnh khởi động iOS để báo lỗi crash của Google Mobile Ads không xung đột với Firebase Crashlytics; trường hệ điều hành trong log game đổi thành os_version (định dạng VNG v2.6)",
+          "Trước khi test chuyển: kiểm tra dịch vụ chuyển và trang lấy mã đã bật; sau lần chuyển đầu tiên, tài khoản Global sở hữu nhân vật đó không chơi Global được nữa; các nhân vật khác chuyển lần lượt bằng mã riêng; tiến độ mùa (vòng Sprint, đồ câu và cá) có thể bị reset; Android version code 37 / iOS build number 10"
+        ]
+      },
+      "links": [
+        {
+          "type": "download",
+          "url": "https://drive.google.com/drive/folders/1g2oR_F94BYUGbIhHcnRaT_Fg3IXXMRvS"
+        },
+        {
+          "type": "notes",
+          "url": "https://drive.google.com/file/d/1c7M-XR0l9Vcrg86TvHE386x8IUnXzjBo/view",
+          "sub": "CHANGELOG.md"
+        },
+        {
+          "type": "bugs",
+          "url": "https://docs.google.com/spreadsheets/d/14g6otVzfoXDKBOT16iqXg8fi6QOoWqPO8HOnLcgRv5Y/edit",
+          "sub": "VN + SEA"
+        }
+      ]
+    },
+    {
       "ver": "0.0.3.8",
       "date": "2026-12-09",
       "kind": "live",
-      "current": true,
+      "current": false,
       "tag": {
         "zh": "测试中",
         "en": "Testing",

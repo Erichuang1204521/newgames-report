@@ -56,10 +56,60 @@
  ],
  "builds": [
   {
-   "ver": "0.0.5.2",
+   "ver": "0.0.5.3",
    "date": "2026-12-23",
    "kind": "live",
    "current": true,
+   "tag": {
+    "zh": "测试中",
+    "en": "Testing",
+    "vi": "Đang test"
+   },
+   "items": {
+    "zh": [
+     "目前还进不了游戏大厅：服务器部署问题（研发 12/23 说明）。请先确认正式包上传商店、从商店下载后能正常启动",
+     "正式包（VN、SEA，Android、iOS）已接入 LIAPP 保护，QA 包不接；LIAPP 会在启动时检查设备，模拟器、越狱 / root 设备或检测到外挂工具时可能停止游戏，这类设备请用 QA 包测试",
+     "请在正式包上检查启动时间和登录",
+     "好友邀请链接改为打开 VN 或 SEA 商店页（之前打开的是全球版）",
+     "Android 正式包重新提供 .aab（0.0.5.1、0.0.5.2 缺少）；version code 44 / iOS build number 4"
+    ],
+    "en": [
+     "The build cannot reach the lobby yet because of a server deployment issue (developer note, 12/23). First, please check that the production packages start normally after store upload and download",
+     "Production packages (VN and SEA, Android and iOS) are now protected by LIAPP; QA packages are not. LIAPP checks the device at start and can stop the game on emulators, rooted or jailbroken devices, or when it finds hacking tools; use QA packages on those devices",
+     "Please check start time and sign-in on the production packages",
+     "The friend invite link now opens the VN or SEA store page (it used to open the Global game)",
+     "The Android production .aab is included again (missing from 0.0.5.1 and 0.0.5.2); version code 44 / iOS build number 4"
+    ],
+    "vi": [
+     "Bản này chưa vào được sảnh game do vấn đề triển khai server (nhà phát triển báo 23/12). Trước mắt, vui lòng kiểm tra bản chính thức có khởi động bình thường sau khi tải lên và tải về từ cửa hàng",
+     "Bản chính thức (VN và SEA, Android và iOS) đã được bảo vệ bằng LIAPP, bản QA thì không. LIAPP kiểm tra thiết bị khi khởi động và có thể dừng game trên giả lập, máy root / jailbreak hoặc khi phát hiện công cụ hack; hãy dùng bản QA trên các thiết bị này",
+     "Vui lòng kiểm tra thời gian khởi động và đăng nhập trên bản chính thức",
+     "Link mời bạn bè nay mở trang cửa hàng VN hoặc SEA (trước đây mở bản Global)",
+     "Có lại file .aab chính thức cho Android (bản 0.0.5.1 và 0.0.5.2 bị thiếu); version code 44 / iOS build number 4"
+    ]
+   },
+   "links": [
+    {
+     "type": "download",
+     "url": "https://drive.google.com/drive/folders/1oONUejJcaMqimB4ScYz-a4HdfVIVUz1u"
+    },
+    {
+     "type": "notes",
+     "url": "https://drive.google.com/file/d/1WuA8PCFDKsR8aCrUUrUtBF9pRtv-I9eP/view",
+     "sub": "CHANGELOG.md"
+    },
+    {
+     "type": "bugs",
+     "url": "https://docs.google.com/spreadsheets/d/1Ll7kVSpU9bUIzFutEhpI4ofA6qxOZM7GxnIIZBPfBEY/edit",
+     "sub": "VN + SEA"
+    }
+   ]
+  },
+  {
+   "ver": "0.0.5.2",
+   "date": "2026-12-23",
+   "kind": "live",
+   "current": false,
    "tag": {
     "zh": "测试中",
     "en": "Testing",

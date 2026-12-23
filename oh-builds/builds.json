@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "quick": [
   {
    "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,60 @@
  ],
  "builds": [
   {
+   "ver": "0.0.5.2",
+   "date": "2026-12-23",
+   "kind": "live",
+   "current": true,
+   "tag": {
+    "zh": "测试中",
+    "en": "Testing",
+    "vi": "Đang test"
+   },
+   "items": {
+    "zh": [
+     "目前还进不了游戏大厅：VNG Firebase 环境尚未完全就绪（研发 12/23 说明）；测试前需部署服务器包 0.1.2，QA 包还需登记 App Check 调试令牌",
+     "QA 包和正式包改为连接 VNG 游戏后端；之前 QA 包的角色和迁移码在本版不能用",
+     "VNG SDK 从 1.21.0 升级到 1.22.0（Android、iOS），iOS 的 Firebase SDK 同步更新；请重新检查登录、账号管理和支付",
+     "角色迁移：设置里新增「Transfer Global Character」按钮，迁移页面新增简体中文、泰语、印尼语，迁移码报错提示细分（部分提示需后续服务器更新才生效）",
+     "商店评分弹窗改为通过第 6 关后出现；大厅公告和侧边栏公告按钮恢复；包含全球版 1.46 最新修复。Android 只有 APK，没有 .aab；version code 43 / iOS build number 3"
+    ],
+    "en": [
+     "The build cannot reach the lobby yet: the VNG Firebase environment is not fully ready (developer note, 12/23). Testing needs server package 0.1.2, and QA builds also need the App Check debug token registered",
+     "QA and production packages now connect to VNG's game backend; characters and transfer codes from earlier QA builds do not work here",
+     "VNG SDK updated from 1.21.0 to 1.22.0 on Android and iOS, with a matching Firebase SDK on iOS; please recheck sign-in, account management and purchases",
+     "Character transfer: new \"Transfer Global Character\" button in Settings, transfer screen in Simplified Chinese, Thai and Indonesian, and separate code error messages (some need a later server update)",
+     "Store review popup now appears after main stage 6; lobby notice and side menu notice button are back; includes the latest Global 1.46 fixes. Android has APKs only, no .aab; version code 43 / iOS build number 3"
+    ],
+    "vi": [
+     "Bản này chưa vào được sảnh game: môi trường Firebase của VNG chưa sẵn sàng hoàn toàn (nhà phát triển báo 23/12). Trước khi test cần gói server 0.1.2; bản QA còn cần đăng ký App Check debug token",
+     "Bản QA và bản chính thức nay kết nối backend game của VNG; nhân vật và mã chuyển từ các bản QA trước không dùng được ở đây",
+     "VNG SDK nâng từ 1.21.0 lên 1.22.0 trên Android và iOS, Firebase SDK trên iOS cập nhật theo; vui lòng kiểm tra lại đăng nhập, quản lý tài khoản và thanh toán",
+     "Chuyển nhân vật: thêm nút \"Transfer Global Character\" trong Cài đặt, màn hình chuyển có thêm tiếng Trung giản thể, Thái, Indonesia, thông báo lỗi mã tách riêng (một số cần cập nhật server sau)",
+     "Popup đánh giá cửa hàng hiện sau khi qua màn 6; thông báo ở sảnh và nút thông báo ở menu bên hoạt động lại; gồm các bản sửa mới nhất của Global 1.46. Android chỉ có APK, không có .aab; version code 43 / iOS build number 3"
+    ]
+   },
+   "links": [
+    {
+     "type": "download",
+     "url": "https://drive.google.com/drive/folders/1Oqa2d3noVoCqSpHP0Qk2CmC4S8wRIoWk"
+    },
+    {
+     "type": "notes",
+     "url": "https://drive.google.com/file/d/1untIacRtrfGDcHa_4J-3506dbvnB3Uz-/view",
+     "sub": "CHANGELOG.md"
+    },
+    {
+     "type": "bugs",
+     "url": "https://docs.google.com/spreadsheets/d/17WDocgDRM_Lp5vsYTE14AP-pqIP9PfalROyYF1515VU/edit",
+     "sub": "VN + SEA"
+    }
+   ]
+  },
+  {
    "ver": "0.0.4.1",
    "date": "2026-12-18",
    "kind": "live",
-   "current": true,
+   "current": false,
    "tag": {
     "zh": "测试中",
     "en": "Testing",

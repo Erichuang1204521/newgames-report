@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "quick": [
   {
    "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,60 @@
  ],
  "builds": [
   {
+   "ver": "0.0.5.4",
+   "date": "2026-12-28",
+   "kind": "live",
+   "current": true,
+   "tag": {
+    "zh": "测试中",
+    "en": "Testing",
+    "vi": "Đang test"
+   },
+   "items": {
+    "zh": [
+     "VN 和 SEA 玩家改为同服，服务器名为 VNG-1、VNG-2…；已有角色留在 VN-1 或 SEA-1，只有新账号进 VNG-1。测试前请先把 VNG-1 加进两个包 Android 和 iOS 的沙盒支付白名单，否则新账号测试支付可能失败",
+     "切换 Google 账号后，游戏会跟着换成新账号；Apple 账号切换尚未确认，请重测",
+     "iOS 恢复显示特权按钮和 VN 年龄标识；年龄标识换成 18+ 并缩小 20%（Android、iOS）；设置里恢复 Facebook 和 Discord 按钮；好友邀请里的游戏名统一为 Overgeared Hero VNG",
+     "服务器端已修复，请重测：网页商店和礼包码邮件跟随游戏语言、迁移卡在第 2/5 步、竞技场显示「结算中」、SEA 支付",
+     "本版未修复：iOS 首次启动崩溃（调查中）、传说自选道具（奖励评估中）；version code 45 / iOS build number 5"
+    ],
+    "en": [
+     "VN and SEA players now play on the same servers, named VNG-1, VNG-2 and so on; existing characters stay on VN-1 or SEA-1, and only new accounts join VNG-1. Before testing, please add VNG-1 to the sandbox purchase allowlist for both apps on Android and iOS, or test purchases by new accounts can fail",
+     "After you switch to another Google account, the game follows the new account; the Apple case is not confirmed yet, please retest",
+     "The Privilege button and the VN age rating logo are shown again on iOS; the logo is now the 18+ version and 20% smaller (Android and iOS); Facebook and Discord buttons are back in Settings; friend invites always use the name Overgeared Hero VNG",
+     "Fixed on the server, please retest: Web Shop and gift code mails follow the game language, transfer stuck at step 2/5, Arena \"settlement in progress\", SEA payment",
+     "Not fixed in this build: iOS crash on first launch (under investigation) and the Legendary character selector item (reward under review); version code 45 / iOS build number 5"
+    ],
+    "vi": [
+     "Người chơi VN và SEA nay chơi chung server, tên là VNG-1, VNG-2...; nhân vật cũ vẫn ở VN-1 hoặc SEA-1, chỉ tài khoản mới vào VNG-1. Trước khi test, vui lòng thêm VNG-1 vào allowlist thanh toán sandbox cho cả hai app trên Android và iOS, nếu không tài khoản mới có thể test thanh toán thất bại",
+     "Sau khi đổi sang tài khoản Google khác, game sẽ theo tài khoản mới; trường hợp Apple chưa được xác nhận, vui lòng test lại",
+     "iOS hiển thị lại nút Đặc quyền và logo độ tuổi của bản VN; logo đổi sang 18+ và nhỏ hơn 20% (Android và iOS); nút Facebook và Discord có lại trong Cài đặt; lời mời bạn bè luôn dùng tên Overgeared Hero VNG",
+     "Đã sửa phía server, vui lòng test lại: thư từ Web Shop và gift code theo ngôn ngữ game, chuyển nhân vật bị kẹt ở bước 2/5, Đấu trường báo \"đang tổng kết\", thanh toán SEA",
+     "Chưa sửa trong bản này: iOS bị crash khi mở lần đầu (đang điều tra), vật phẩm tự chọn nhân vật Huyền thoại (đang xem xét phần thưởng); version code 45 / iOS build number 5"
+    ]
+   },
+   "links": [
+    {
+     "type": "download",
+     "url": "https://drive.google.com/drive/folders/1u5kAH3Waovl6JFvVwTQPl19kGJCB4J1q"
+    },
+    {
+     "type": "notes",
+     "url": "https://drive.google.com/file/d/1R-XsreUnBRKL6rL3lW4swKThjvGBYnQD/view",
+     "sub": "CHANGELOG.md"
+    },
+    {
+     "type": "bugs",
+     "url": "https://docs.google.com/spreadsheets/d/1qVQmcxRcz7L5t_QRSssOPaZ67hFWbgy2E0MyxcF-h8k/edit",
+     "sub": "VN + SEA"
+    }
+   ]
+  },
+  {
    "ver": "0.0.5.3",
    "date": "2026-12-23",
    "kind": "live",
-   "current": true,
+   "current": false,
    "tag": {
     "zh": "测试中",
     "en": "Testing",

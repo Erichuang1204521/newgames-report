@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "quick": [
   {
    "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,54 @@
  ],
  "builds": [
   {
-   "ver": "0.0.5.4",
+   "ver": "0.0.5.5",
    "date": "2026-12-28",
    "kind": "live",
    "current": true,
+   "tag": {
+    "zh": "测试中",
+    "en": "Testing",
+    "vi": "Đang test"
+   },
+   "items": {
+    "zh": [
+     "游戏现在会把日志（BiLog）发送到 VNG 环境；0.0.5.1 到 0.0.5.4 都没有发送游戏日志",
+     "除日志外，游戏没有其他改动；其余内容同 0.0.5.4",
+     "Android version code 46 / iOS build number 6"
+    ],
+    "en": [
+     "The game now sends its logs (BiLog) to the VNG environment; builds 0.0.5.1 to 0.0.5.4 did not send game logs",
+     "There are no other changes to the game; everything else is the same as 0.0.5.4",
+     "Android version code 46 / iOS build number 6"
+    ],
+    "vi": [
+     "Game hiện đã gửi log (BiLog) về môi trường VNG; các bản 0.0.5.1 đến 0.0.5.4 chưa gửi log game",
+     "Ngoài log, game không có thay đổi nào khác; phần còn lại giống 0.0.5.4",
+     "Android version code 46 / iOS build number 6"
+    ]
+   },
+   "links": [
+    {
+     "type": "download",
+     "url": "https://drive.google.com/drive/folders/13V8ofOlIGMFonGacaSzJT9aa6Z1NRVoK"
+    },
+    {
+     "type": "notes",
+     "url": "https://drive.google.com/file/d/1eB9GCqyM3LzZ16842j8ZgxcZQKrtoFZW/view",
+     "sub": "CHANGELOG.md"
+    },
+    {
+     "type": "bugs",
+     "url": "https://docs.google.com/spreadsheets/d/1ayYHESObgASKYWTfvouWt_jg9EiTGZgNPyPdeRKx9g8/edit",
+     "sub": "VN + SEA"
+    }
+   ]
+  },
+  {
+   "ver": "0.0.5.4",
+   "date": "2026-12-28",
+   "kind": "live",
+   "current": false,
    "tag": {
     "zh": "测试中",
     "en": "Testing",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "quick": [
   {
    "url": "https://drive.google.com/drive/folders/1jN_6kE3y7JaVt4mbv7TUljV-W-LVX2zs",
@@ -56,10 +56,60 @@
  ],
  "builds": [
   {
+   "ver": "0.0.5.6",
+   "date": "2026-12-30",
+   "kind": "live",
+   "current": true,
+   "tag": {
+    "zh": "测试中",
+    "en": "Testing",
+    "vi": "Đang test"
+   },
+   "items": {
+    "zh": [
+     "iOS 首次打开：启动时没有网络会先等最多 10 秒再继续，不再停在“请检查网络”；没有网络时关闭游戏不再算崩溃。还没在出问题的手机上确认，请从 TestFlight 全新安装后重测",
+     "SEA 版换成新的游戏图标，VN 版不变",
+     "QA 包改连 QA 服务器，正式包连正式服务器；0.0.5.5 及之前的 QA 包连的也是正式服务器",
+     "白名单里的 IP 可以跳过开服等待画面；要先在 Operation Console 的 Server 页面加测试者的公网 IP，再重开游戏",
+     "没有改：Selector-Character-Legendary 一次兑换要用 50 个，奖励少于 50 个用不了"
+    ],
+    "en": [
+     "iOS first launch: with no network at launch, the game now waits up to 10 seconds and then continues, instead of stopping at \"Please check your internet.\"; closing the app with no network is no longer reported as a crash. Not yet confirmed on an affected device: please retest with a new install from TestFlight",
+     "SEA builds use the new app icon; the VN icon is unchanged",
+     "QA builds now connect to the QA server and production builds to the production server; up to 0.0.5.5, QA builds also connected to the production server",
+     "An IP on the whitelist skips the server opening screen; add the tester's public IP on the Server page of the Operation Console, then restart the game",
+     "Not changed: one exchange of Selector-Character-Legendary uses 50 of the item, so a reward of fewer than 50 cannot be used"
+    ],
+    "vi": [
+     "iOS mở lần đầu: nếu lúc mở không có mạng, game sẽ chờ tối đa 10 giây rồi tiếp tục, không còn dừng ở thông báo kiểm tra mạng; đóng game khi không có mạng không còn bị ghi nhận là crash. Chưa xác nhận trên máy bị lỗi: vui lòng cài mới từ TestFlight và test lại",
+     "Bản SEA dùng icon game mới, bản VN giữ nguyên",
+     "Bản QA kết nối server QA, bản Production kết nối server Production; đến 0.0.5.5, bản QA cũng kết nối server Production",
+     "IP trong whitelist sẽ bỏ qua màn hình chờ mở server; thêm IP public của người test ở trang Server trong Operation Console rồi mở lại game",
+     "Không thay đổi: mỗi lần đổi Selector-Character-Legendary cần 50 cái, phần thưởng dưới 50 cái không dùng được"
+    ]
+   },
+   "links": [
+    {
+     "type": "download",
+     "url": "https://drive.google.com/drive/folders/14YnPC56L4LuMutAWmOT_ZiicEpTvR-d2"
+    },
+    {
+     "type": "notes",
+     "url": "https://drive.google.com/file/d/1NYu0TugTKb4ndgfdHO1l0noY6_AD__Bh/view",
+     "sub": "CHANGELOG.md"
+    },
+    {
+     "type": "bugs",
+     "url": "https://docs.google.com/spreadsheets/d/17hAlDJAPNvC6dKTAx_fs0_NeJ4xewDX49ju_Cq1-Qc4/edit",
+     "sub": "VN + SEA"
+    }
+   ]
+  },
+  {
    "ver": "0.0.5.5",
    "date": "2026-12-28",
    "kind": "live",
-   "current": true,
+   "current": false,
    "tag": {
     "zh": "测试中",
     "en": "Testing",
